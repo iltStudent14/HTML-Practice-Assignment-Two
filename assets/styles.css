@@ -1,0 +1,116 @@
+:root {
+  --primary: #2a5298;
+  --secondary: #1e3c72;
+  --background: #f9f9f9;
+  --text: #222;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+
+header {
+  background: var(--primary);
+  color: #fff;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+  align-items: center;
+}
+
+nav li {
+  margin: 0.5em 1em;
+  display: flex;
+  align-items: center;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  max-width: 900px;
+  margin: 2em auto;
+  padding: 1em;
+}
+
+section {
+  margin-bottom: 2em;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  max-width: 400px;
+}
+
+label {
+  font-weight: 600;
+}
+
+input, textarea {
+  padding: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+}
+
+button {
+  background: var(--secondary);
+  color: #fff;
+  border: none;
+  padding: 0.75em 1.5em;
+  border-radius: 4px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: var(--primary);
+}
+
+footer {
+  background: var(--secondary);
+  color: #fff;
+  text-align: center;
+  padding: 1em 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Responsive Design: Mobile First */
+
+@media (min-width: 700px) {
+  nav ul {
+    justify-content: flex-start;
+  }
+  nav li.toggle-nav-item {
+    margin-left: auto;
+    padding-left: 2em;
+  }
+  main {
+    display: flex;
+    flex-direction: row;
+    gap: 2em;
+  }
+  section {
+    flex: 1;
+  }
+  form {
+    max-width: 600px;
+  }
+}
